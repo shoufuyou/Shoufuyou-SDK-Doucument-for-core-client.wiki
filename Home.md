@@ -32,8 +32,7 @@
 &nbsp;- [异步通知参数说明](https://github.com/shoufuyou/Shoufuyou-SDK-Doucument-for-key-client/wiki/%E6%9C%8D%E5%8A%A1%E5%99%A8%E5%BC%82%E6%AD%A5%E9%80%9A%E7%9F%A5%E8%AF%B4%E6%98%8E)<br/>
 &nbsp;- [异步通知特性](https://github.com/shoufuyou/Shoufuyou-SDK-Doucument-for-key-client/wiki/%E6%9C%8D%E5%8A%A1%E5%99%A8%E5%BC%82%E6%AD%A5%E9%80%9A%E7%9F%A5%E8%AF%B4%E6%98%8E)<br/>
 &nbsp;- [异步通知触发条件](https://github.com/shoufuyou/Shoufuyou-SDK-Doucument-for-key-client/wiki/%E6%9C%8D%E5%8A%A1%E5%99%A8%E5%BC%82%E6%AD%A5%E9%80%9A%E7%9F%A5%E8%AF%B4%E6%98%8E)<br/>
-- [测试环境](https://github.com/shoufuyou/Shoufuyou-SDK-Doucument-for-key-client/wiki/%E6%B5%8B%E8%AF%95%E7%8E%AF%E5%A2%83)<br/>
-- [线上环境](https://github.com/shoufuyou/Shoufuyou-SDK-Doucument-for-key-client/wiki/%E7%BA%BF%E4%B8%8A%E7%8E%AF%E5%A2%83)<br/>
+- [环境配置](https://github.com/shoufuyou/Shoufuyou-SDK-Doucument-for-key-client/wiki/%E7%8E%AF%E5%A2%83%E9%85%8D%E7%BD%AE)<br/>
 - [常见问题](https://github.com/shoufuyou/Shoufuyou-SDK-Doucument-for-key-client/wiki/%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98)<br/>
 
 此外，首付游会提供相关开发语言的Demo或者SDK，里面提供相关安全机制和编解码的Library，这里不再赘述。<br/>
