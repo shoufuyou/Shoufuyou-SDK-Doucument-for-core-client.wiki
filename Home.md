@@ -38,5 +38,5 @@
 此外，首付游会提供相关开发语言的Demo或者SDK，里面提供相关安全机制和编解码的Library，这里不再赘述。<br/>
 
 [Java 语言下载](https://github.com/shoufuyou/SDK-Doucument/raw/master/shoufuyou-sdk-java-2.0.0.zip)  
-[Php 语言下载](https://github.com/shoufuyou/SDK-Doucument/raw/master/shoufuyou-sdk-php-2.2.0.zip)  
+[Php 语言下载](https://github.com/shoufuyou/SDK-Doucument/raw/master/shoufuyou-sdk-php-2.2.2.zip)  
 [C# 语言下载](https://github.com/shoufuyou/SDK-Doucument/raw/master/shoufuyou-sdk-C%23-2.0.0.rar)
