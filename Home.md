@@ -39,4 +39,4 @@
 
 [Java版下载](https://github.com/shoufuyou/SDK-Doucument/raw/master/shoufuyou-sdk-java-2.2.1.zip)  
 [PHP版下载](https://github.com/shoufuyou/SDK-Doucument/raw/master/shoufuyou-sdk-php-2.2.3.zip)  
-[C#版下载](https://github.com/shoufuyou/SDK-Doucument/raw/master/shoufuyou-sdk-C%23-2.0.0.rar)
+[C#版下载](https://github.com/shoufuyou/SDK-Doucument/raw/master/shoufuyou-sdk-csharp-v2.3.0.zip)
