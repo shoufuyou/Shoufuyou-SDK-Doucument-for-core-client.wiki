@@ -15,6 +15,7 @@
 
 - [应用案例](https://github.com/shoufuyou/Shoufuyou-SDK-Doucument-for-key-client/wiki/%E5%BA%94%E7%94%A8%E6%A1%88%E4%BE%8B)<br/>
 - [名词解释](https://github.com/shoufuyou/Shoufuyou-SDK-Doucument-for-key-client/wiki/%E5%90%8D%E8%AF%8D%E8%A7%A3%E9%87%8A)<br/>
+- [技术综述](https://github.com/shoufuyou/Shoufuyou-SDK-Doucument-for-core-client/wiki/首付游SDK技术综述)<br/>
 - [业务流程](https://github.com/shoufuyou/Shoufuyou-SDK-Doucument-for-key-client/wiki/%E4%B8%9A%E5%8A%A1%E6%B5%81%E7%A8%8B)<br/>
 - [请求响应报文格式说明](https://github.com/shoufuyou/Shoufuyou-SDK-Doucument-for-key-client/wiki/%E8%AF%B7%E6%B1%82%E5%93%8D%E5%BA%94%E6%8A%A5%E6%96%87%E6%A0%BC%E5%BC%8F%E8%AF%B4%E6%98%8E)<br/>
  &nbsp;- [请求响应公共参数说明](https://github.com/shoufuyou/Shoufuyou-SDK-Doucument-for-key-client/wiki/%E8%AF%B7%E6%B1%82%E5%93%8D%E5%BA%94%E6%8A%A5%E6%96%87%E6%A0%BC%E5%BC%8F%E8%AF%B4%E6%98%8E)<br/>
