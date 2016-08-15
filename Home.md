@@ -12,8 +12,9 @@
 
  __本文档包含以下内容：__ <br  />
 
-
 - [应用案例](https://github.com/shoufuyou/Shoufuyou-SDK-Doucument-for-key-client/wiki/%E5%BA%94%E7%94%A8%E6%A1%88%E4%BE%8B)<br/>
+
+- [前端改造方案](https://github.com/shoufuyou/SDK-Doucument/blob/57535fbf8c7e1d097f05ccfb1f24fdcacbdb0547/%E9%A6%96%E4%BB%98%E6%B8%B8%E4%BF%A1%E7%94%A8%E6%94%AF%E4%BB%98%E5%90%88%E4%BD%9C%E6%96%B9%E6%A1%88.pdf)
 - [名词解释](https://github.com/shoufuyou/Shoufuyou-SDK-Doucument-for-key-client/wiki/%E5%90%8D%E8%AF%8D%E8%A7%A3%E9%87%8A)<br/>
 - [技术综述](https://github.com/shoufuyou/Shoufuyou-SDK-Doucument-for-core-client/wiki/首付游SDK技术综述)<br/>
 - [业务流程](https://github.com/shoufuyou/Shoufuyou-SDK-Doucument-for-key-client/wiki/%E4%B8%9A%E5%8A%A1%E6%B5%81%E7%A8%8B)<br/>
