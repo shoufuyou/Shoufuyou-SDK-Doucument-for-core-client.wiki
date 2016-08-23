@@ -17,6 +17,8 @@
 - [交易收单接口](https://github.com/shoufuyou/Shoufuyou-SDK-Doucument-for-core-client/wiki/%E4%BA%A4%E6%98%93%E6%94%B6%E5%8D%95%E6%8E%A5%E5%8F%A3(trade.create))
 - [交易查询接口](https://github.com/shoufuyou/Shoufuyou-SDK-Doucument-for-core-client/wiki/%E4%BA%A4%E6%98%93%E6%9F%A5%E8%AF%A2%E6%8E%A5%E5%8F%A3(trade.query))
 - [交易退款接口](https://github.com/shoufuyou/Shoufuyou-SDK-Doucument-for-core-client/wiki/%E4%BA%A4%E6%98%93%E9%80%80%E6%AC%BE%E6%8E%A5%E5%8F%A3(trade.refund))
+- [交易退款查询接口](https://github.com/shoufuyou/Shoufuyou-SDK-Doucument-for-core-client/wiki/%E4%BA%A4%E6%98%93%E9%80%80%E6%AC%BE%E6%9F%A5%E8%AF%A2%E6%8E%A5%E5%8F%A3(trade.refund.query))
+- [交易利率查询接口](https://github.com/shoufuyou/Shoufuyou-SDK-Doucument-for-core-client/wiki/%E4%BA%A4%E6%98%93%E5%88%A9%E7%8E%87%E6%9F%A5%E8%AF%A2%E6%8E%A5%E5%8F%A3(trade.rate.query))
 - [异步通知](https://github.com/shoufuyou/Shoufuyou-SDK-Doucument-for-core-client/wiki/%E5%BC%82%E6%AD%A5%E9%80%9A%E7%9F%A5)
 - [常见问题](https://github.com/shoufuyou/Shoufuyou-SDK-Doucument-for-core-client/wiki/%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98)
 
