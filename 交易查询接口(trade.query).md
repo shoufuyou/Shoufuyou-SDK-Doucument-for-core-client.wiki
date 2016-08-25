@@ -158,11 +158,6 @@ method: trade.query<br/>
       <td>
          'WAIT_PAY'，等待支付
 'PAY_SUCCESS'，支付成功
-'WAIT_REFUND'，等待退款
-'REFUND_FAILED'，退款失
-败
-'REFUND_SUCCESS'，退款
-成功
 'CANCELED'，已取消
       </td>
       <td>
