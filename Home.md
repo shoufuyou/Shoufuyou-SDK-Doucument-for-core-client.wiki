@@ -26,5 +26,5 @@
 此外，首付游会提供相关开发语言的SDK和Demo，里面提供相关安全机制和编解码的Library，这里不再赘述。
 
 - [Java版下载](https://github.com/shoufuyou/SDK-Doucument/raw/master/shoufuyou-sdk-java-2.4.0.zip)  
-- [PHP版下载](https://github.com/shoufuyou/SDK-Doucument/raw/master/shoufuyou-sdk-php-2.3.0.zip)  
+- [PHP版下载](https://github.com/shoufuyou/SDK-Doucument/raw/master/shoufuyou-sdk-php-2.4.0.zip)  
 - [C#版下载](https://github.com/shoufuyou/SDK-Doucument/raw/master/shoufuyou-sdk-csharp-v2.3.0.zip)
