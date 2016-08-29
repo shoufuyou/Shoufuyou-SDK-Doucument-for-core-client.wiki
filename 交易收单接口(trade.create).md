@@ -758,7 +758,7 @@ Tourist：出行人列表里单个出行人的信息说明(只传大人信息)
          是
       </td>
       <td>
-         'WAIT_PAY'，等待支付<br/>'PAY_SUCCESS'，退款成功<br/>'CANCELED'，已取消
+         'WAIT_PAY'，等待支付<br/>'PAY_SUCCESS'，支付成功<br/>'CANCELED'，已取消
       </td>
       <td>
          PAY_SUCCESS
