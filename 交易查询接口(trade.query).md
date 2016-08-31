@@ -41,7 +41,7 @@ method: trade.query<br/>
          必填
       </td>
       <td>
-         用户在商家的订单侧重具体业务，称之为业务订单，查询时merchant_order_id和trade_number至少提供一个进行查询
+         用户在商家的订单侧重具体业务，称之为业务订单
       </td>
       <td>
          10010101
@@ -52,7 +52,7 @@ method: trade.query<br/>
 ###请求参数示例
 
 {<br/>
-　　merchant_order_id: "201604181725081345",<br/>	　　trade_number: "201604281451098465"<br/>
+　　merchant_order_id: "201604181725081345"<br/>
 }
 
 ###响应参数说明
