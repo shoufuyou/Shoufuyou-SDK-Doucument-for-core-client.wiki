@@ -38,33 +38,13 @@ method: trade.query<br/>
          String
       </td>
       <td>
-         选择性必填
+         必填
       </td>
       <td>
          用户在商家的订单侧重具体业务，称之为业务订单，查询时merchant_order_id和trade_number至少提供一个进行查询
       </td>
       <td>
          10010101
-      </td>
-   </tr>
-   <tr>
-      <td>
-         trade_number
-      </td>
-      <td>
-         首付游交易号
-      </td>
-      <td>
-         String
-      </td>
-      <td>
-         选择性必填
-      </td>
-      <td>
-         本次请求首付游内部的交易号，可供今后商户查询或者对账使用，查询时merchant_order_id和trade_number至少提供一个进行查询
-      </td>
-      <td>
-         20151125181509213
       </td>
    </tr>
 </table>
