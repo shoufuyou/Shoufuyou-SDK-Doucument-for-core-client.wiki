@@ -1,8 +1,8 @@
-首付游系统致力于为旅游、商旅等行业的商户提供信用消费解决方案，商户可以通过接入首付游SDK的方式来使用首付游提供的各种服务，这里主要从技术层面来描述接入首付游SDK的方式和交互细节。  
+首付游系统致力于为旅游、商旅等行业的商户提供信用消费解决方案，商户可以通过接入首付游SDK的方式来使用首付游提供的各种服务，这里主要从技术层面来描述接入首付游SDK的方式和交互细节。
 #####首付游SDK目前支持PC端、移动端（wap）等终端类型
 
 ###本文档主要描述了：
-   
+
 - 首付游消费交易业务流程和应用示例
 - 商户服务器和首付游服务器交互接口的请求和应答规范
 - 首付游接口的公共参数，和每个业务接口的参数细节
@@ -10,7 +10,7 @@
 
 
 ###本文档包含以下内容：
-- [应用案例](https://github.com/shoufuyou/Shoufuyou-SDK-Doucument-for-core-client/wiki/%E5%BA%94%E7%94%A8%E6%A1%88%E4%BE%8B)  
+- [应用案例](https://github.com/shoufuyou/Shoufuyou-SDK-Doucument-for-core-client/wiki/%E5%BA%94%E7%94%A8%E6%A1%88%E4%BE%8B)
 - [业务流程](https://github.com/shoufuyou/Shoufuyou-SDK-Doucument-for-core-client/wiki/%E4%B8%9A%E5%8A%A1%E6%B5%81%E7%A8%8B)
 - [环境配置](https://github.com/shoufuyou/Shoufuyou-SDK-Doucument-for-core-client/wiki/%E7%8E%AF%E5%A2%83%E9%85%8D%E7%BD%AE)
 - [接口公共请求参数](https://github.com/shoufuyou/Shoufuyou-SDK-Doucument-for-core-client/wiki/%E6%8E%A5%E5%8F%A3%E5%85%AC%E5%85%B1%E8%AF%B7%E6%B1%82%E5%8F%82%E6%95%B0)
@@ -19,12 +19,12 @@
 - [交易退款接口(trade.refund)](https://github.com/shoufuyou/Shoufuyou-SDK-Doucument-for-core-client/wiki/%E4%BA%A4%E6%98%93%E9%80%80%E6%AC%BE%E6%8E%A5%E5%8F%A3(trade.refund))
 - [交易退款查询接口(trade.refund.query)](https://github.com/shoufuyou/Shoufuyou-SDK-Doucument-for-core-client/wiki/%E4%BA%A4%E6%98%93%E9%80%80%E6%AC%BE%E6%9F%A5%E8%AF%A2%E6%8E%A5%E5%8F%A3(trade.refund.query))
 - [交易利率查询接口(trade.rate.query)](https://github.com/shoufuyou/Shoufuyou-SDK-Doucument-for-core-client/wiki/%E4%BA%A4%E6%98%93%E5%88%A9%E7%8E%87%E6%9F%A5%E8%AF%A2%E6%8E%A5%E5%8F%A3(trade.rate.query))
-- [异步通知](https://github.com/shoufuyou/Shoufuyou-SDK-Doucument-for-core-client/wiki/%E5%BC%82%E6%AD%A5%E9%80%9A%E7%9F%A5)
+- [异步通知(after_pay_notify)](https://github.com/shoufuyou/Shoufuyou-SDK-Doucument-for-core-client/wiki/%E5%BC%82%E6%AD%A5%E9%80%9A%E7%9F%A5)
 - [常见问题](https://github.com/shoufuyou/Shoufuyou-SDK-Doucument-for-core-client/wiki/%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98)
 
 
 此外，首付游会提供相关开发语言的SDK和Demo，里面提供相关安全机制和编解码的Library，这里不再赘述。
 
-- [Java版下载](https://github.com/shoufuyou/SDK-Doucument/raw/master/shoufuyou-sdk-java-2.4.0.zip)  
+- [Java版下载](https://github.com/shoufuyou/SDK-Doucument/raw/master/shoufuyou-sdk-java-2.4.0.zip)
 - [PHP版下载](https://github.com/shoufuyou/SDK-Doucument/raw/master/shoufuyou-sdk-php-2.4.0.zip)  (5.4或以上)
 - [C#版下载](https://github.com/shoufuyou/SDK-Doucument/raw/master/shoufuyou-sdk-csharp-v2.3.0.zip)
