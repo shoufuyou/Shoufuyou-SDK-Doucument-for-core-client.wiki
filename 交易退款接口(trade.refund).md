@@ -9,7 +9,7 @@ method: trade.refund
 | 参数 | 参数名称 | 类型 | 必填 | 描述 | 范例 |
 | -----| ----| ----| ----| ----| ----|
 | merchant\_order\_id | 商户订单号 | String | 是 | 商家的订单号 | 10010101
-| merchant\_refund\_id  | 退款流水号	| String | 是 | 订单对应的退款流水号 | 2015112518150
+| merchant\_refund\_id  | 退款流水号	| String | 是 | 商家为这笔订单退款生成的退款流水号 | 2015112518150
 | refund\_amount  | 退款金额 | int | 是 | 商户本次请求的退款金额（单位分） | 12000（120元）
 | refund\_reason  | 退款理由 | String | 是 | 商户本次请求的退款理由 | 用户不想出行
 
