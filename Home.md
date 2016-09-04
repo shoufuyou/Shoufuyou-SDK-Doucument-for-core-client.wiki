@@ -23,8 +23,12 @@
 - [常见问题](https://github.com/shoufuyou/Shoufuyou-SDK-Doucument-for-core-client/wiki/%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98)
 
 
+### 相关开发语言的SDK和Demo
 此外，首付游会提供相关开发语言的SDK和Demo，里面提供相关安全机制和编解码的Library，这里不再赘述。
 
 - [Java版下载](https://github.com/shoufuyou/SDK-Doucument/raw/master/shoufuyou-sdk-java-2.4.0.zip)
 - [PHP版下载](https://github.com/shoufuyou/SDK-Doucument/raw/master/shoufuyou-sdk-php-2.4.0.zip)  (5.4或以上)
 - [C#版下载](https://github.com/shoufuyou/SDK-Doucument/raw/master/shoufuyou-sdk-csharp-v2.3.0.zip)
+
+### 快速接入指南
+以 `shoufuyou-sdk-php-2.4.0` 为例, 讲解快速接入流程
