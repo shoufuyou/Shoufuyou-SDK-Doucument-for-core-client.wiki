@@ -15,6 +15,8 @@
 - [交易退款接口(trade.refund)](https://github.com/shoufuyou/Shoufuyou-SDK-Doucument-for-core-client/wiki/%E4%BA%A4%E6%98%93%E9%80%80%E6%AC%BE%E6%8E%A5%E5%8F%A3(trade.refund))
 - [交易退款查询接口(trade.refund.query)](https://github.com/shoufuyou/Shoufuyou-SDK-Doucument-for-core-client/wiki/%E4%BA%A4%E6%98%93%E9%80%80%E6%AC%BE%E6%9F%A5%E8%AF%A2%E6%8E%A5%E5%8F%A3(trade.refund.query))
 - [交易利率查询接口(trade.rate.query)](https://github.com/shoufuyou/Shoufuyou-SDK-Doucument-for-core-client/wiki/%E4%BA%A4%E6%98%93%E5%88%A9%E7%8E%87%E6%9F%A5%E8%AF%A2%E6%8E%A5%E5%8F%A3(trade.rate.query))
+- [交易取消接口(trade.cancel)](https://github.com/shoufuyou/Shoufuyou-SDK-Doucument-for-core-client/wiki/%E4%BA%A4%E6%98%93%E5%8F%96%E6%B6%88%E6%8E%A5%E5%8F%A3(trade.cancel))
+- [交易对账单下载地址查询(trade.statement.downloadurl.query)](https://github.com/shoufuyou/Shoufuyou-SDK-Doucument-for-core-client/wiki/%E4%BA%A4%E6%98%93%E5%AF%B9%E8%B4%A6%E5%8D%95%E4%B8%8B%E8%BD%BD%E5%9C%B0%E5%9D%80%E6%9F%A5%E8%AF%A2(trade.statement.downloadurl.query))
 - [异步通知(after_pay_notify)](https://github.com/shoufuyou/Shoufuyou-SDK-Doucument-for-core-client/wiki/%E5%BC%82%E6%AD%A5%E9%80%9A%E7%9F%A5)
 
 其他：
@@ -32,6 +34,8 @@
 - [交易退款接口(trade.refund)](https://github.com/shoufuyou/Shoufuyou-SDK-Doucument-for-core-client/wiki/%E4%BA%A4%E6%98%93%E9%80%80%E6%AC%BE%E6%8E%A5%E5%8F%A3(trade.refund))
 - [交易退款查询接口(trade.refund.query)](https://github.com/shoufuyou/Shoufuyou-SDK-Doucument-for-core-client/wiki/%E4%BA%A4%E6%98%93%E9%80%80%E6%AC%BE%E6%9F%A5%E8%AF%A2%E6%8E%A5%E5%8F%A3(trade.refund.query))
 - [交易利率查询接口(trade.rate.query)](https://github.com/shoufuyou/Shoufuyou-SDK-Doucument-for-core-client/wiki/%E4%BA%A4%E6%98%93%E5%88%A9%E7%8E%87%E6%9F%A5%E8%AF%A2%E6%8E%A5%E5%8F%A3(trade.rate.query))
+- [交易取消接口(trade.cancel)](https://github.com/shoufuyou/Shoufuyou-SDK-Doucument-for-core-client/wiki/%E4%BA%A4%E6%98%93%E5%8F%96%E6%B6%88%E6%8E%A5%E5%8F%A3(trade.cancel))
+- [交易对账单下载地址查询(trade.statement.downloadurl.query)](https://github.com/shoufuyou/Shoufuyou-SDK-Doucument-for-core-client/wiki/%E4%BA%A4%E6%98%93%E5%AF%B9%E8%B4%A6%E5%8D%95%E4%B8%8B%E8%BD%BD%E5%9C%B0%E5%9D%80%E6%9F%A5%E8%AF%A2(trade.statement.downloadurl.query))
 - [异步通知(after_pay_notify)](https://github.com/shoufuyou/Shoufuyou-SDK-Doucument-for-core-client/wiki/%E5%BC%82%E6%AD%A5%E9%80%9A%E7%9F%A5)
 - [常见问题](https://github.com/shoufuyou/Shoufuyou-SDK-Doucument-for-core-client/wiki/%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98)
 - [快速接入指南](https://github.com/shoufuyou/Shoufuyou-SDK-Doucument-for-core-client/wiki/%E5%BF%AB%E9%80%9F%E6%8E%A5%E5%85%A5%E6%8C%87%E5%8D%97)
