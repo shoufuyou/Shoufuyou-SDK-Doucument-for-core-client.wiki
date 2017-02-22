@@ -321,7 +321,7 @@ method: trade.create<br/>
          是
       </td>
       <td>
-         出发日期（格式yyyy-mm-dd）
+         出发日期（格式yyyy-MM-dd）
       </td>
       <td>
          2016-03-04
@@ -361,7 +361,7 @@ method: trade.create<br/>
          否
       </td>
       <td>
-         出发时间（格式yyyy-mm-dd HH:ii:ss）
+         出发时间（格式yyyy-MM-dd HH:mm:ss）
       </td>
       <td>
          2016-03-04 09:52:00
@@ -381,7 +381,7 @@ method: trade.create<br/>
          否
       </td>
       <td>
-         到达时间（格式yyyy-mm-dd HH:ii:ss）
+         到达时间（格式yyyy-MM-dd HH:mm:ss）
       </td>
       <td>
          2016-03-04 12:35:00
