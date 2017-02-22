@@ -249,6 +249,26 @@ method: trade.create<br/>
    </tr>
    <tr>
       <td>
+         flight_number
+      </td>
+      <td>
+         航班号
+      </td>
+      <td>
+         String
+      </td>
+      <td>
+         否
+      </td>
+      <td>
+         航班号（联程机票只需传输第一个航段的航班号）
+      </td>
+      <td>
+         Ca9583
+      </td>
+   </tr>
+   <tr>
+      <td>
          departure
       </td>
       <td>
@@ -325,6 +345,46 @@ method: trade.create<br/>
       </td>
       <td>
          2016-03-26
+      </td>
+   </tr>
+   <tr>
+      <td>
+         departure_time
+      </td>
+      <td>
+         出发时间
+      </td>
+      <td>
+         String
+      </td>
+      <td>
+         否
+      </td>
+      <td>
+         出发时间（格式yyyy-mm-dd HH:ii:ss）
+      </td>
+      <td>
+         2016-03-04 09:52:00
+      </td>
+   </tr>
+   <tr>
+      <td>
+         arrival_time
+      </td>
+      <td>
+         到达时间
+      </td>
+      <td>
+         String
+      </td>
+      <td>
+         否
+      </td>
+      <td>
+         到达时间（格式yyyy-mm-dd HH:ii:ss）
+      </td>
+      <td>
+         2016-03-04 12:35:00
       </td>
    </tr>
    <tr>
