@@ -856,5 +856,5 @@ https://m.shoufuyou.com/user/bills?mobile=13888888888
 　　trade_status: "PAY_SUCCESS",<br/>
 　　merchant_order_id: "201604181725081345"<br/>
 　　order_amount:"180000",<br/>
-　　bill_url:“https://m.shoufuyou.com/user/bills?mobile=13888888888"<br/>
+　　bill_url:“https://bill-mobile.shoufuyou.com"<br/>
 }
