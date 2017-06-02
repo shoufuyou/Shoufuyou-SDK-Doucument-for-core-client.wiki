@@ -4,6 +4,8 @@
 method: trade.create<br/>
 商户请求首付游生成首付游交易单。
 ###注：测试环境验证码：1234
+###app接入请尽量将webview上面native bar的底背景置成白色
+
 
 ###请求参数说明
 <table>
