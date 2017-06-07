@@ -5,6 +5,7 @@ method: trade.statement.downloadurl.query
 商户请求首付游对账单下载地址查询
 
 ###请求参数说明
+
 | 参数 | 参数名称 | 类型 | 必填 | 描述 | 范例 |
 | -----| ----| ----| ----| ----| ----|
 | statement\_date | 对账单时间 | String | 是 | 账单时间：日对账单格式为yyyy-MM-dd，月对账单格式为yyyy-MM。 | 2016-04-05
