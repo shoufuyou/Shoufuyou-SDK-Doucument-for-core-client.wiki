@@ -506,7 +506,7 @@ method: trade.create<br/>
          出行人列表，根据出行人数填写，Tourist定义详见下方。
       </td>
       <td>
-         
+         出行人列表，根据出行人数填写，Tourist定义详见下方。
       </td>
    </tr>
 </table>
