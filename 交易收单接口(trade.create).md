@@ -844,7 +844,7 @@ Tourist：出行人列表里单个出行人的信息说明(只传大人信息)
 https://m.shoufuyou.com/user/bills?mobile=13888888888
       </td>
       <td>
-         https://m.shoufuyou.com/user/bills?mobile=13888888888
+         https://bill-mobile.shoufuyou.com
       </td>
    </tr>
 </table>
