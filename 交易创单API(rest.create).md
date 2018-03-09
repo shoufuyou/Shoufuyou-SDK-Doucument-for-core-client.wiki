@@ -3,7 +3,6 @@
 ###功能描述
 method: rest.create<br/>
 商户请求首付游生成首付游交易单。<br/>
-###注：测试环境验证码：1234<br/>
 ###app接入请尽量将webview上面native bar的底背景置成白色
 
 
