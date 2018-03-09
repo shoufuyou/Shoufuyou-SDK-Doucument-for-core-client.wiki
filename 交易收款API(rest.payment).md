@@ -53,12 +53,13 @@ method: trade.create<br/>
 * 请求参数务必要真实，必须和商户处的订单信息一致
 
 ###请求参数示例
-{
-    "trade_number":"201803091545072690",
-    "discount_id":"256",
-    "discount_type":"order",
-    "periods":"13"
-}
+<br />
+{<br />
+    trade_number:201803091545072690,<br />
+    discount_id:256,<br />
+    discount_type:order,<br />
+    periods:13<br />
+}<br />
 
 ###响应参数说明
 <table>
