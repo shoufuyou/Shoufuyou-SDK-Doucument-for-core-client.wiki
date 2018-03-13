@@ -852,10 +852,119 @@ https://m.shoufuyou.com/user/bills?mobile=13888888888
 ###响应参数示例
 
 {
-<br/>　　code: "10000",	
-　　message: "",<br/>　　trade_number: "201604281451098465",	<br/>
-　　trade_status: "PAY_SUCCESS",<br/>
-　　merchant_order_id: "201604181725081345"<br/>
-　　order_amount:"180000",<br/>
-　　bill_url:“https://bill-mobile.shoufuyou.com"<br/>
+    "trade":{
+        "created_ip":"47.93.76.136",
+        "version":"2.0",
+        "merchant_id":"3300000001",
+        "external_order_id":1520935932,
+        "return_url":"http://sdk.sfydev.com/after_pay_return.php",
+        "biz_content":"{"merchant_order_id":1520935932,"product_type":"flight","product_name":"leon测试订单【牡丹差旅服务年卡_金卡】","product_url":"https:\/\/m.shootout.com\/products\/1001363","product_id":"1001215","order_amount":120000,"periods":0,"time_limit":60,"tourist_adult_number":2,"tourist_kid_number":0,"tourist_baby_number":0,"flight_number":"ca9573","departure":"XMN","arrival":"PEK","departure_date":"2017-09-11","return_date":"2019-12-25","departure_time":"2018-03-04 09:52:00","arrival_time":"2019-03-04 12:35:00","hotel_class":0,"source_type":"wap","return_url":"http:\/\/sdk.sfydev.com\/after_pay_return.php","notify_url":"http:\/\/sdk.sfydev.com\/after_pay_notify.php","tourists":[{"name":"孙宇豪","name_spelling":"sunyuhao","id_card_number":"310230199312224154","mobile":"13701710735","email":"173180213@qq.com"}]}",
+        "created_time":"2018-03-13 18:12:12",
+        "trade_number":"201803131812053563",
+        "sms_channel":"clan",
+        "id":1428601,
+        "product_id":"1001215",
+        "product_name":"leon测试订单【牡丹差旅服务年卡_金卡】",
+        "product_type":"flight",
+        "product_url":"https://m.shootout.com/products/1001363",
+        "price":120000,
+        "time_limit":60,
+        "tourist_number":2,
+        "tourist_kid_number":0,
+        "tourist_baby_number":0,
+        "flight_number":"ca9573",
+        "departure":"XMN",
+        "arrival":"PEK",
+        "departure_date":"2017-09-11",
+        "return_date":"2019-12-25",
+        "departure_time":"2018-03-04 09:52:00",
+        "arrival_time":"2019-03-04 12:35:00",
+        "source_type":"wap",
+        "emergency_name":null,
+        "emergency_mobile":null,
+        "emergency_relationship":null,
+        "notify_url":"http://sdk.sfydev.com/after_pay_notify.php",
+        "pay_option":"undecided",
+        "order_count":0,
+        "is_owner_confirmed":0,
+        "check_status":"unchecked",
+        "periods":2,
+        "status_modified_time":"2018-03-13 18:12:12",
+        "extra_param":null,
+        "channel_fee_discount":0,
+        "channel_fee":0,
+        "merchant_channel":"",
+        "sdk_branch":"sdk3",
+        "merchant_name":"测试商户号",
+        "merchant_discount_name":"服务费爱免不免",
+        "merchant_discount":0
+    },
+    "tourist":{
+        "id":1052301,
+        "trade_id":1428601,
+        "name":"孙宇豪",
+        "id_card_number":"310230199312224154",
+        "mobile":"13701710735",
+        "is_main":1,
+        "email":"173180213@qq.com",
+        "name_pinyin":"SUNYUHAO",
+        "passport_number":""
+    },
+    "fake_trade_count":"500,942",
+    "is_need_guide":false,
+    "sdk_branch":"sdk3",
+    "merchant_activity":{
+        "2":{
+            "type":"立减",
+            "memo":"随机立减30~2018元"
+        },
+        "4":{
+            "type":"立减",
+            "memo":"随机立减30~2018元"
+        },
+        "7":{
+            "type":"立减",
+            "memo":"随机立减30~2018元"
+        },
+        "13":{
+            "type":"立减",
+            "memo":"随机立减30~2018元"
+        }
+    },
+    "pay_info":{
+        "order_amount":120720,
+        "down_payment":0,
+        "monthly_payment":120720,
+        "original_down_payment":0,
+        "original_monthly_payment":120720,
+        "sfy_fee":720,
+        "original_sfy_fee":720,
+        "sfy_fee_discount":"1",
+        "discount_amount":0,
+        "periods":2,
+        "sfy_total_fee":720,
+        "original_sfy_total_fee":720,
+        "sfy_period_fee":"[0,720]",
+        "credit_amount":120720,
+        "discount_type":"",
+        "discount_flag":false,
+        "price":120000
+    },
+    "is_new_credit":true,
+    "credit":{
+        "total":800000,
+        "used":0,
+        "left":800000,
+        "credit_amt":0
+    },
+    "coupons":{
+        "selected":[
+
+        ],
+        "items":[
+
+        ]
+    },
+    "code":"10000",
+    "message":"请求成功"
 }
