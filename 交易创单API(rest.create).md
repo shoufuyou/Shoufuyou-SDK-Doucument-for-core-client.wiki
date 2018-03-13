@@ -39,35 +39,39 @@ tourists |出行人列表(只传大人信息) |Array <Tourist> |是 |出行人�
 ###响应参数示例
 ```json
 {
-"trade": "201803131851035070",
-"merchant_activity": {
-"2": {
-"type": "立减",
-"memo": "随机立减30~2018元"
-},
-"4": {
-"type": "立减",
-"memo": "随机立减30~2018元"
-},
-"7": {
-"type": "立减",
-"memo": "随机立减30~2018元"
-},
-"13": {
-"type": "立减",
-"memo": "随机立减30~2018元"
-}
-},
-"pay_info": {
-"order_amount": 120720,
-"down_payment": 0,
-"monthly_payment": 120720
-},
-"coupons": {
-"selected": [],
-"items": []
-},
-"code": "10000",
-"message": "请求成功"
+    "trade":"201803131851035070",
+    "merchant_activity":{
+        "2":{
+            "type":"立减",
+            "memo":"随机立减30~2018元"
+        },
+        "4":{
+            "type":"立减",
+            "memo":"随机立减30~2018元"
+        },
+        "7":{
+            "type":"立减",
+            "memo":"随机立减30~2018元"
+        },
+        "13":{
+            "type":"立减",
+            "memo":"随机立减30~2018元"
+        }
+    },
+    "pay_info":{
+        "order_amount":120720,
+        "down_payment":0,
+        "monthly_payment":120720
+    },
+    "coupons":{
+        "selected":[
+
+        ],
+        "items":[
+
+        ]
+    },
+    "code":"10000",
+    "message":"请求成功"
 }
 ```
