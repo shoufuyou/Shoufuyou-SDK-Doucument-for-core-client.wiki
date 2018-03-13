@@ -5,7 +5,6 @@ method: rest.payment<br/>
 商户请求首付游生成支付信息。<br/>
 ###app接入请尽量将webview上面native bar的底背景置成白色
 
-
 ###请求参数说明
 
 参数|参数名称|类型|必填|描述|范例 
