@@ -38,78 +38,36 @@ tourists |出行人列表(只传大人信息) |Array <Tourist> |是 |出行人�
 
 ###响应参数示例
 ```json
-
 {
-    "trade":{
-        "trade_number":"201803131812053563",
-    },
-    "tourist":{
-        "id":1052301,
-        "trade_id":1428601,
-        "name":"孙宇豪",
-        "id_card_number":"310230199312224154",
-        "mobile":"13701710735",
-        "is_main":1,
-        "email":"173180213@qq.com",
-        "name_pinyin":"SUNYUHAO",
-        "passport_number":""
-    },
-    "fake_trade_count":"500,942",
-    "is_need_guide":false,
-    "sdk_branch":"sdk3",
-    "merchant_activity":{
-        "2":{
-            "type":"立减",
-            "memo":"随机立减30~2018元"
-        },
-        "4":{
-            "type":"立减",
-            "memo":"随机立减30~2018元"
-        },
-        "7":{
-            "type":"立减",
-            "memo":"随机立减30~2018元"
-        },
-        "13":{
-            "type":"立减",
-            "memo":"随机立减30~2018元"
-        }
-    },
-    "pay_info":{
-        "order_amount":120720,
-        "down_payment":0,
-        "monthly_payment":120720,
-        "original_down_payment":0,
-        "original_monthly_payment":120720,
-        "sfy_fee":720,
-        "original_sfy_fee":720,
-        "sfy_fee_discount":"1",
-        "discount_amount":0,
-        "periods":2,
-        "sfy_total_fee":720,
-        "original_sfy_total_fee":720,
-        "sfy_period_fee":"[0,720]",
-        "credit_amount":120720,
-        "discount_type":"",
-        "discount_flag":false,
-        "price":120000
-    },
-    "is_new_credit":true,
-    "credit":{
-        "total":800000,
-        "used":0,
-        "left":800000,
-        "credit_amt":0
-    },
-    "coupons":{
-        "selected":[
-
-        ],
-        "items":[
-
-        ]
-    },
-    "code":"10000",
-    "message":"请求成功"
+"trade": "201803131851035070",
+"merchant_activity": {
+"2": {
+"type": "立减",
+"memo": "随机立减30~2018元"
+},
+"4": {
+"type": "立减",
+"memo": "随机立减30~2018元"
+},
+"7": {
+"type": "立减",
+"memo": "随机立减30~2018元"
+},
+"13": {
+"type": "立减",
+"memo": "随机立减30~2018元"
+}
+},
+"pay_info": {
+"order_amount": 120720,
+"down_payment": 0,
+"monthly_payment": 120720
+},
+"coupons": {
+"selected": [],
+"items": []
+},
+"code": "10000",
+"message": "请求成功"
 }
 ```
