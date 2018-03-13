@@ -39,7 +39,7 @@ tourists |出行人列表(只传大人信息) |Array <Tourist> |是 |出行人�
 ###响应参数示例
 ```json
 {
-    "trade":"201803131851035070",
+    "trade":"201803131853052215",
     "merchant_activity":{
         "2":{
             "type":"立减",
@@ -59,16 +59,28 @@ tourists |出行人列表(只传大人信息) |Array <Tourist> |是 |出行人�
         }
     },
     "pay_info":{
-        "order_amount":120720,
-        "down_payment":0,
-        "monthly_payment":120720
+        "order_amount":120316,
+        "down_payment":67196,
+        "monthly_payment":53120
     },
     "coupons":{
-        "selected":[
-
-        ],
+        "selected":{
+            "id":223,
+            "created_time":"2018-01-30 11:36:55",
+            "periods":"all",
+            "discount_name":"随机立减30~2018元",
+            "discount_type":"order",
+            "is_valid":"1"
+        },
         "items":[
-
+            {
+                "id":223,
+                "created_time":"2018-01-30 11:36:55",
+                "periods":"all",
+                "discount_name":"随机立减30~2018元",
+                "discount_type":"order",
+                "is_valid":"1"
+            }
         ]
     },
     "code":"10000",
