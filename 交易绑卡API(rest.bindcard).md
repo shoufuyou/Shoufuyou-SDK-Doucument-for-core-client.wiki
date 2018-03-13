@@ -1,7 +1,7 @@
 <br/>[<<返回文档首页](https://github.com/shoufuyou/Shoufuyou-SDK-Doucument-for-core-client/wiki/home)<br/>
 
 ###功能描述
-method: rest.payment<br/>
+method: rest.bind-card<br/>
 商户请求首付游生成支付信息。<br/>
 ###app接入请尽量将webview上面native bar的底背景置成白色
 
