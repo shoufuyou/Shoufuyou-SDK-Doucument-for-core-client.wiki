@@ -850,6 +850,7 @@ https://m.shoufuyou.com/user/bills?mobile=13888888888
 
 
 ###响应参数示例
+```json
 
 {
     "trade":{
@@ -968,3 +969,4 @@ https://m.shoufuyou.com/user/bills?mobile=13888888888
     "code":"10000",
     "message":"请求成功"
 }
+```
