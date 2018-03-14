@@ -103,12 +103,9 @@ message|错误消息|String|参照返回
 ### 需要绑卡返回参数说明
 参数|参数名称|类型|描述|范例 
 ----|------|----|----|----
-trade_number|交易号|String|首付游交易号|201803131853052215
-merchant_activity|商家活动|String|商家活动|参照返回
-pay_info|支付信息|String|支付信息|参照返回
-coupons|优惠券|String|当前订单可用优惠券信列表|selected为创建订单所选优惠券id，items为当前用户在当前商户可用所有券列表
-code|状态码|Int|10000
+code|状态码|Int|4005为需要绑卡的code，可做判断依据
 message|错误消息|String|参照返回
+trade_number|首付游订单号|String|201803131853052220
 
 ### 需要绑卡返回参数实例
 ```json
