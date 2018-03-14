@@ -107,7 +107,7 @@ code|状态码|Int|4005为需要绑卡的code，可做判断依据
 message|错误消息|String|参照返回
 trade_number|首付游订单号|String|201803131853052220
 
-### 当rest.create返回结果code=4005，且有trade_number时候，请求参数需要trade_number
+### 当rest.create返回结果code=4005，是需要绑卡。有trade_number存在时，请求绑卡接口需要携带trade_number参数。
 
 ### 需要绑卡返回参数实例
 ```json
