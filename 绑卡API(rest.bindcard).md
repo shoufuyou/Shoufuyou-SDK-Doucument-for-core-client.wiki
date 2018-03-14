@@ -5,6 +5,8 @@ method: rest.bind-card<br/>
 商户请求首付游进行订单绑卡。<br/>
 app接入请尽量将webview上面native bar的底背景置成白色
 
+### 注：本接口为credit.apply和rest.create在返回绑卡时候进行调用。
+
 ### 请求参数说明
 参数|参数名称|类型|必填|描述|范例 
 ----|------|----|----|----|----
