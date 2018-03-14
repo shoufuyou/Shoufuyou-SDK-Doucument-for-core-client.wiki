@@ -2,7 +2,7 @@
 
 ### 功能描述
 method: rest.bind-card<br/>
-商户请求首付游生成支付信息。<br/>
+商户请求首付游进行订单绑卡。<br/>
 app接入请尽量将webview上面native bar的底背景置成白色
 
 ### 请求参数说明
