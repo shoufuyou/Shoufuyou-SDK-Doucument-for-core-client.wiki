@@ -11,8 +11,7 @@ method: rest.create<br/>
 参数|参数名称|类型|必填|描述|范例 
 ----|------|----|----|----|----
 merchant_order_id |商户订单号 |String |是 |用户在商家的订单侧重旅游业务，称之为业务订单 |10010101
-product_type |产品类型 |String |是 |产品类型：free_tour：自由行group_tour：跟团游local_tour：当地游
-flight|机票 |flight
+product_type |产品类型 |String |是 |产品类型：free_tour：自由行group_tour：跟团游local_tour：当地游flight：机票 |flight
 product_name |产品名称 |String |是 |产品名称 |上海到东京五天三晚自由行
 product_url |产品url |String |否 |产品url |http://xx.com/products/10847841
 product_id |产品id |String |否 |产品id号 |10847841
