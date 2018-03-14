@@ -11,8 +11,8 @@ method: rest.payment<br/>
 ----|------|----|----|----|----
 merchant_order_id |商户订单号 |String |是 |用户在商家的订单侧重旅游业务，称之为业务订单 |10010101
 trade_number|首付游订单号|String|是|用户在商家的订单侧重旅游业务，称之为业务订单|201803091545072690
-discount_id|优惠券ID|Int|是|创单后，返回的可用券列表。|256
-discount_type|折扣类型|String|是|折扣类型|order
+discount_id|优惠券ID|Int|否|创单后，返回的可用券列表。|256 依赖于rest.create总coupon.items
+discount_type|折扣类型|String|否|折扣类型|依赖于选中券id的discount_type字段，如：order
 periods|分期数|Int|是|用户下单所选分期数|3、6、12
 
 ### 响应参数说明
