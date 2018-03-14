@@ -1,12 +1,12 @@
 <br/>[<<返回文档首页](https://github.com/shoufuyou/Shoufuyou-SDK-Doucument-for-core-client/wiki/home)<br/>
 
-###功能描述
+### 功能描述
 method: rest.create<br/>
 商户请求首付游生成首付游交易单。<br/>
 ###app接入请尽量将webview上面native bar的底背景置成白色
 
 
-###请求参数说明
+### 请求参数说明
 
 参数|参数名称|类型|必填|描述|范例 
 ----|------|----|----|----|----
@@ -36,10 +36,22 @@ return_url |回调地址 |String |是 |页面回调地址 |https://xxx.com/retur
 notify_url |通知地址 |String |是 |异步通知地址 |https://xxx.com/after-pay-notify
 tourists |出行人列表(只传大人信息) |Array <Tourist> |是 |出行人列表，根据出行人数填写，Tourist定义详见下方。 |出行人列表，根据出行人数填写，Tourist定义详见下方。
 
-###响应参数示例
+### 响应参数说明
+
+参数|参数名称|类型|描述|范例 
+----|------|----|----|----
+trade_number|交易号|String|首付游交易号|201803131853052215
+merchant_activity|商家活动|String|商家活动|参照返回
+pay_info|支付信息|String|支付信息|参照返回
+coupons|优惠券|String|当前订单可用优惠券信列表|selected为创建订单所选优惠券id，items为当前用户在当前商户可用所有券列表
+code|状态码|Int|10000
+message|错误消息|String|参照返回
+
+
+### 响应参数示例
 ```json
 {
-    "trade":"201803131853052215",
+    "trade_number":"201803131853052215",
     "merchant_activity":{
         "2":{
             "type":"立减",
