@@ -1,470 +1,77 @@
 <br/>[<<返回文档首页](https://github.com/shoufuyou/Shoufuyou-SDK-Doucument-for-core-client/wiki/home)<br/>
 
-###功能描述
+### 功能描述
 method: credit.apply<br/>
 商户请求信用飞查询一个额度申请的具体信息。
 
-###请求参数说明
+### 请求参数说明
+参数|参数名称|类型|必填|描述|范例
+----|----|----|----|----|----
+apply_id|商户申请id|String|必填|本次额度申请的id|10010101
+id_card_number|身份证号|String|必填|身份证号|410568198503035496
+name|姓名|String|必填|姓名|张三
+mobile|手机号|String|必填|手机号|18521643212
+source_type|端类型|String|必填|端类型|wap
+return_url|同步通知地址|String|必填|同步通知地址|https://url/retrun_url
+notify_url|异步通知地址|String|必填|异步通知地址|https://url/notify_url
+extra_param|额外参数|String|选填|额外参数|111 
 
-<table>
-   <tr>
-      <th>
-         参数
-      </th>
-      <th>
-         参数名称
-      </th>
-      <th>
-         类型
-      </th>
-      <th>
-         必填
-      </th>
-      <th>
-         描述
-      </th>
-      <th>
-         范例
-      </th>
-   </tr>
-   <tr>
-      <td>
-         apply_id
-      </td>
-      <td>
-         商户申请id
-      </td>
-      <td>
-         String
-      </td>
-      <td>
-         必填
-      </td>
-      <td>
-         本次额度申请的id
-      </td>
-      <td>
-         10010101
-      </td>
-   </tr>
-   <tr>
-      <td>
-         id_card_number
-      </td>
-      <td>
-         身份证号
-      </td>
-      <td>
-         String
-      </td>
-      <td>
-         必填
-      </td>
-      <td>
-         身份证号
-      </td>
-      <td>
-         410568198503035496
-      </td>
-   </tr>
-   <tr>
-      <td>
-         name
-      </td>
-      <td>
-         姓名
-      </td>
-      <td>
-         String
-      </td>
-      <td>
-         必填
-      </td>
-      <td>
-         姓名
-      </td>
-      <td>
-         张三 
-      </td>
-   </tr>
-   <tr>
-      <td>
-         mobile
-      </td>
-      <td>
-         手机号
-      </td>
-      <td>
-         String
-      </td>
-      <td>
-         必填
-      </td>
-      <td>
-         手机号
-      </td>
-      <td>
-         18521643212
-      </td>
-   </tr>
-   <tr>
-      <td>
-         source_type
-      </td>
-      <td>
-         端类型
-      </td>
-      <td>
-         String
-      </td>
-      <td>
-         必填
-      </td>
-      <td>
-         端类型
-      </td>
-      <td>
-         wap
-      </td>
-   </tr>
-   <tr>
-      <td>
-         return_url
-      </td>
-      <td>
-         同步通知地址
-      </td>
-      <td>
-         String
-      </td>
-      <td>
-         必填
-      </td>
-      <td>
-         同步通知地址
-      </td>
-      <td>
-         https://url/retrun_url
-      </td>
-   </tr>
-   <tr>
-      <td>
-         notify_url
-      </td>
-      <td>
-         异步通知地址
-      </td>
-      <td>
-         String
-      </td>
-      <td>
-         必填
-      </td>
-      <td>
-         异步通知地址
-      </td>
-      <td>
-         https://url/notify_url
-      </td>
-   </tr>
-   <tr>
-      <td>
-         extra_param
-      </td>
-      <td>
-         额外参数
-      </td>
-      <td>
-         String
-      </td>
-      <td>
-         选填
-      </td>
-      <td>
-         额外参数
-      </td>
-      <td>
-         111
-      </td>
-   </tr>
-</table>
-
-###请求参数示例
-
-{<br/>
-　　apply_id: "11111111111"<br/>
-　　id_card_number: "410568198503035496"<br/>
-　　name: "张三"<br/>
-　　mobile: "18521643212"<br/>
-　　source_type: "wap"<br/>
-　　return_url: "https://url/retrun_url"<br/>
-　　notify_url: "https://url/notify_url"<br/>
-　　extra_param: "111"<br/>
-}
-
-###响应参数说明
-<table>
-   <tr>
-      <th>
-         参数
-      </th>
-      <th>
-         参数名称
-      </th>
-      <th>
-         类型
-      </th>
-      <th>
-         必填
-      </th>
-      <th>
-         描述
-      </th>
-      <th>
-         范例
-      </th>
-   </tr>
-   <tr>
-      <td>
-         code
-      </td>
-      <td>
-         返回的结果码
-      </td>
-      <td>
-         String
-      </td>
-      <td>
-         是
-      </td>
-      <td>
-         10000- 成功生成订单；非10000为错误码
-      </td>
-      <td>
-         10000
-      </td>
-   </tr>
-   <tr>
-      <td>
-         message
-      </td>
-      <td>
-         返回结果码对应的字符串解释
-      </td>
-      <td>
-         String
-      </td>
-      <td>
-         是
-      </td>
-      <td>
-          如code参数里的描述
-      </td>
-      <td>
-         请求成功
-      </td>
-   </tr>
-   <tr>
-      <th colspan="6">
-         如果成功生成交易单则应答里包含下述结果
-      </th>
-   </tr>
-<tr>
-      <td>
-         apply_number
-      </td>
-      <td>
-         信用飞流水号
-      </td>
-      <td>
-         String
-      </td>
-      <td>
-         是
-      </td>
-      <td>
-         信用飞流水号
-      </td>
-      <td>
-         2017040715205678902
-      </td>
-   </tr>
-   <tr>
-      <td>
-         apply_id
-      </td>
-      <td>
-         商户申请流水号
-      </td>
-      <td>
-         String
-      </td>
-      <td>
-         是
-      </td>
-      <td>
-         商户申请流水号
-      </td>
-      <td>
-         11111111111111
-      </td>
-   </tr>
-   <tr>
-      <td>
-         id_card_number
-      </td>
-      <td>
-         身份证号
-      </td>
-      <td>
-         String
-      </td>
-      <td>
-         必填
-      </td>
-      <td>
-         身份证号
-      </td>
-      <td>
-         410568198503035496
-      </td>
-   </tr>
-   <tr>
-      <td>
-         name
-      </td>
-      <td>
-         姓名
-      </td>
-      <td>
-         String
-      </td>
-      <td>
-         必填
-      </td>
-      <td>
-         姓名
-      </td>
-      <td>
-         张三 
-      </td>
-   </tr>
-   <tr>
-      <td>
-         mobile
-      </td>
-      <td>
-         手机号
-      </td>
-      <td>
-         String
-      </td>
-      <td>
-         必填
-      </td>
-      <td>
-         手机号
-      </td>
-      <td>
-         18521643212
-      </td>
-   </tr>
-   <tr>
-      <td>
-         status
-      </td>
-      <td>
-         状态
-      </td>
-      <td>
-         String
-      </td>
-      <td>
-         是
-      </td>
-      <td>
-         'SUCCESS':成功，'FAILED':失败，'NONE':未处理
-      </td>
-      <td>
-         SUCCESS
-      </td>
-   </tr>
-   <tr>
-      <td>
-         credit_line_amount
-      </td>
-      <td>
-         消费额度
-      </td>
-      <td>
-         String
-      </td>
-      <td>
-         是
-      </td>
-      <td>
-         消费额度（单位为分）
-      </td>
-      <td>
-         500000
-      </td>
-   </tr>
-   <tr>
-      <td>
-         cash_line_amount
-      </td>
-      <td>
-         现金额度
-      </td>
-      <td>
-         String
-      </td>
-      <td>
-         是
-      </td>
-      <td>
-         现金额度（单位为分）
-      </td>
-      <td>
-         200000
-      </td>
-   </tr>
-   <tr>
-      <td>
-         extra_param
-      </td>
-      <td>
-         额外参数
-      </td>
-      <td>
-         String
-      </td>
-      <td>
-         是
-      </td>
-      <td>
-         额外参数，同步通知和异步通知原样返回
-      </td>
-      <td>
-         测试数据
-      </td>
-   </tr>
-   
-</table>
-
-
-###响应参数示例
-
+### 请求参数示例
+```json
 {
-<br/>　　code: "10000",<br/>
-　　message: "请求成功"<br/>
-　　apply_number: "2017040715205678902"<br/>
-　　apply_number: "11111111111111"<br/>
-　　name: "姓名"<br/>
-　　id_card_number: "身份证"<br/>
-　　mobile: "手机号"<br/>
-　　status: "SUCCESS"<br/>
-　　credit_line_amount: "500000"<br/>
-　　cash_line_amount: "200000"<br/>
-　　extra_param: "111"<br/>
+    "apply_id":"11111111111",
+    "id_card_number":"410568198503035496",
+    "name":"张三",
+    "mobile":"18521643212",
+    "source_type":"wap",
+    "return_url":"https://url/retrun_url",
+    "notify_url":"https://url/notify_url",
+    "extra_param":"111"
 }
+```
+
+### 响应参数说明
+参数|参数名称|类型|必填|描述|范例
+----|----|----|----|----|----
+code|返回的结果码|String|是|10000- 成功生成订单；非10000为错误码|10000
+message|返回结果码对应的字符串解释|String|是|如code参数里的描述|请求成功
+如果成功生成交易单则应答里包含下述结果
+apply_number|信用飞流水号|String|是|信用飞流水号|2017040715205678902
+apply_id|商户申请流水号|String|是|商户申请流水号|11111111111111
+id_card_number|身份证号|String|必填|身份证号|410568198503035496
+name|姓名|String|必填|姓名|张三
+mobile|手机号|String|必填|手机号|18521643212
+status|状态|String|是|'SUCCESS':成功，'FAILED':失败，'NONE':未处理|SUCCESS
+credit_line_amount|消费额度|String|是|消费额度（单位为分）|500000
+cash_line_amount|现金额度|String|是|现金额度（单位为分）|200000
+extra_param|额外参数|String|是|额外参数，同步通知和异步通知原样返回|测试数据
+
+### 响应参数示例
+```json
+{
+    "code":"10000",
+    "message":"请求成功",
+    "apply_number":"11111111111111",
+    "name":"姓名",
+    "id_card_number":"身份证",
+    "mobile":"手机号",
+    "status":"SUCCESS",
+    "credit_line_amount":"500000",
+    "cash_line_amount":"200000",
+    "extra_param":"111"
+}
+```
+
+### 需要绑卡参数响应说明
+参数|参数名称|类型|必填|描述|范例
+----|----|----|----|----|----
+code|返回的结果码|String|是|20036- 成功生成订单；非10000为错误码|10000
+message|返回结果码对应的字符串解释|String|是|如code参数里的描述|三一致校验不通过！
+
+### 需要绑卡参数响应实例
+```json
+{
+    "code":"20036",
+    "message":"三一致校验不通过！",
+}
+```
