@@ -1,11 +1,11 @@
 <br/>[<<返回文档首页](https://github.com/shoufuyou/Shoufuyou-SDK-Doucument-for-core-client/wiki/home)<br/>
 
-###功能描述
+### 功能描述
 method: rest.payment<br/>
 商户请求首付游生成支付信息。<br/>
 ###app接入请尽量将webview上面native bar的底背景置成白色
 
-###请求参数说明
+### 请求参数说明
 
 参数|参数名称|类型|必填|描述|范例 
 ----|------|----|----|----|----
@@ -15,11 +15,22 @@ discount_id|优惠券ID|Int|是|创单后，返回的可用券列表。|256
 discount_type|折扣类型|String|是|折扣类型|order
 periods|分期数|Int|是|用户下单所选分期数|3、6、12
 
-###响应参数示例
+### 响应参数说明
+
+参数|参数名称|类型|描述
+----|------|----|----
+code|状态码|Int|接口状态
+message|消息|String|接口返回消息
+trade_number|交易号|String|首付游交易号
+trade_status|交易状态|Strint|交易状态
+merchant_order_id|商户订单id|String|商户订单号
+order_number|订单金额|String|订单金额
+
+### 响应参数示例
 ```json
 {
     "code":"10000",
-    "message":"10000",
+    "message":"success",
     "trade_number":"201604281451098465",
     "trade_status":"PAY_SUCCESS",
     "merchant_order_id":"201604181725081345",
