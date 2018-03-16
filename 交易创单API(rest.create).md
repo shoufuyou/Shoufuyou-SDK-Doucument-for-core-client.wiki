@@ -3,7 +3,9 @@
 ### 功能描述
 method: rest.create<br/>
 商户请求首付游生成首付游交易单。<br/>
-###app接入请尽量将webview上面native bar的底背景置成白色
+```
+app接入请尽量将webview上面native bar的底背景置成白色
+```
 
 
 ### 请求参数说明
