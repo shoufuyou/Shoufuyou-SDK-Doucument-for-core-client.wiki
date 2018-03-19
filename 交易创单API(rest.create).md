@@ -36,7 +36,7 @@ extra_param |额外参数 |String |否 |若使用该字段，则用户传非空�
 return_url |回调地址 |String |是 |页面回调地址 |https://xxx.com/return
 notify_url |通知地址 |String |是 |异步通知地址 |https://xxx.com/after-pay-notify
 tourists |出行人列表(只传大人信息) |Array <Tourist> |是 |出行人列表，根据出行人数填写，Tourist定义详见下方。 |[{"name":"刘少帅","name_spelling":"liushaoshuai","id_card_number":"610481199207013453","mobile":"18629488128","email":"lesvere@live.com"}]
-loan_user|主贷款人|Array|是|主贷款人，有可能与出行人相同，也有可能不同。|{"name":"刘少帅","name_spelling":"liushaoshuai","id_card_number":"610481199207013453","mobile":"18629488128","email":"lesvere@live.com"}
+loan_user|主贷款人|String|是|主贷款人，有可能与出行人相同，也有可能不同。|{"name":"刘少帅","name_spelling":"liushaoshuai","id_card_number":"610481199207013453","mobile":"18629488128","email":"lesvere@live.com"}
 
 ### 响应参数说明
 
