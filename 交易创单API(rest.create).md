@@ -43,9 +43,9 @@ loan_user|主贷款人|String|是|主贷款人，有可能与出行人相同，�
 参数|参数名称|类型|描述|范例 
 ----|------|----|----|----
 trade_number|交易号|String|首付游交易号|201803131853052215
-merchant_activity|商家活动|String|商家活动|参照返回
-pay_info|支付信息|String|支付信息|参照返回
-coupons|优惠券|String|当前订单可用优惠券信列表|selected为创建订单所选优惠券id，items为当前用户在当前商户可用所有券列表
+merchant_activity|商家活动|jsonArray|商家活动|参照返回
+pay_info|支付信息|jsonArray|支付信息|参照返回
+coupons|优惠券|jsonArray|当前订单可用优惠券信列表|selected为创建订单所选优惠券id，items为当前用户在当前商户可用所有券列表
 code|状态码|Int|10000
 message|错误消息|String|参照返回
 
