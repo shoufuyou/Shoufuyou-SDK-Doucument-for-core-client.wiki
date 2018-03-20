@@ -1,9 +1,11 @@
 <br/>[<<返回文档首页](https://github.com/shoufuyou/Shoufuyou-SDK-Doucument-for-core-client/wiki/home)<br/>
 
 ### 功能描述
-method: rest.payment<br/>
-商户请求首付游生成支付信息。<br/>
-###app接入请尽量将webview上面native bar的底背景置成白色
+```
+method: rest.payment 商户请求首付游生成支付信息。
+app接入请尽量将webview上面native bar的底背景置成白色
+注意：首付游任何业务场景下，金额的单位均为分。
+```
 
 ### 请求参数说明
 
