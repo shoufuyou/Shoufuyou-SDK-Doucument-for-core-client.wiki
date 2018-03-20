@@ -7,7 +7,6 @@ method: rest.create<br/>
 app接入请尽量将webview上面native bar的底背景置成白色
 ```
 
-
 ### 请求参数说明
 
 参数|参数名称|类型|必填|描述|范例 
@@ -52,6 +51,7 @@ message|错误消息|String|参照返回
 
 ### 响应参数示例
 ```json
+
 {
 　　"trade_number":"201803201732031018",
 　　"merchant_activity":[
