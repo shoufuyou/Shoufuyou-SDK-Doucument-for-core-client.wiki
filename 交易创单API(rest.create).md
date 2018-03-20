@@ -53,52 +53,56 @@ message|错误消息|String|参照返回
 ### 响应参数示例
 ```json
 {
-    "trade_number":"201803131853052215",
-    "merchant_activity":{
-        "2":{
-            "type":"立减",
-            "memo":"随机立减30~2018元"
-        },
-        "4":{
-            "type":"立减",
-            "memo":"随机立减30~2018元"
-        },
-        "7":{
-            "type":"立减",
-            "memo":"随机立减30~2018元"
-        },
-        "13":{
-            "type":"立减",
-            "memo":"随机立减30~2018元"
-        }
-    },
-    "pay_info":{
-        "order_amount":120316,
-        "down_payment":67196,
-        "monthly_payment":53120
-    },
-    "coupons":{
-        "selected":{
-            "id":223,
-            "created_time":"2018-01-30 11:36:55",
-            "periods":"all",
-            "discount_name":"随机立减30~2018元",
-            "discount_type":"order",
-            "is_valid":"1"
-        },
-        "items":[
-            {
-                "id":223,
-                "created_time":"2018-01-30 11:36:55",
-                "periods":"all",
-                "discount_name":"随机立减30~2018元",
-                "discount_type":"order",
-                "is_valid":"1"
-            }
-        ]
-    },
-    "code":"10000",
-    "message":"请求成功"
+　　"trade_number":"201803201732031018",
+　　"merchant_activity":[
+　　　　{
+　　　　　　"period":2,
+　　　　　　"type":"立减",
+　　　　　　"memo":"随机立减30~2018元"
+　　　　},
+　　　　{
+　　　　　　"period":4,
+　　　　　　"type":"立减",
+　　　　　　"memo":"随机立减30~2018元"
+　　　　},
+　　　　{
+　　　　　　"period":7,
+　　　　　　"type":"立减",
+　　　　　　"memo":"随机立减30~2018元"
+　　　　},
+　　　　{
+　　　　　　"period":13,
+　　　　　　"type":"立减",
+　　　　　　"memo":"随机立减30~2018元"
+　　　　}
+　　],
+　　"pay_info":{
+　　　　"order_amount":120000,
+　　　　"down_payment":0,
+　　　　"monthly_payment":120000
+　　},
+　　"coupons":{
+　　　　"selected":{
+　　　　　　"id":5381,
+　　　　　　"created_time":"2018-01-08 15:25:34",
+　　　　　　"periods":"3,4",
+　　　　　　"discount_name":"砍价活动3期免息券",
+　　　　　　"discount_type":"free_interest",
+　　　　　　"is_valid":"0"
+　　　　},
+　　　　"items":[
+　　　　　　{
+　　　　　　　　"id":5381,
+　　　　　　　　"created_time":"2018-01-08 15:25:34",
+　　　　　　　　"periods":"3,4",
+　　　　　　　　"discount_name":"砍价活动3期免息券",
+　　　　　　　　"discount_type":"free_interest",
+　　　　　　　　"is_valid":"0"
+　　　　　　}
+　　　　]
+　　},
+　　"code":"10000",
+　　"message":"请求成功"
 }
 ```
 
