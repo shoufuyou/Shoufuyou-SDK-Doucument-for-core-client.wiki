@@ -50,10 +50,9 @@ message|错误消息|String|参照返回
 
 
 ### 响应参数示例
-```json
-
+```
 {
-　　"trade_number":"201803201732031018",
+　　"trade_number":"201803201747098699",
 　　"merchant_activity":[
 　　　　{
 　　　　　　"period":2,
@@ -104,7 +103,9 @@ message|错误消息|String|参照返回
 　　"code":"10000",
 　　"message":"请求成功"
 }
+
 ```
+
 
 ### 需要绑卡返回参数说明
 参数|参数名称|类型|描述|范例 
