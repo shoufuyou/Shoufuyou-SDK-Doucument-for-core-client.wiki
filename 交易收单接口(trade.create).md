@@ -1,13 +1,14 @@
 <br/>[<<返回文档首页](https://github.com/shoufuyou/Shoufuyou-SDK-Doucument-for-core-client/wiki/home)<br/>
 
-###功能描述
-method: trade.create<br/>
-商户请求首付游生成首付游交易单。<br/>
-###注：测试环境验证码：1234<br/>
-###app接入请尽量将webview上面native bar的底背景置成白色
+### 功能描述
+```
+method: trade.create
+商户请求首付游生成首付游交易单。
+```
+### 注：测试环境验证码：1234<br/>
+### app接入请尽量将webview上面native bar的底背景置成白色
 
-
-###请求参数说明
+### 请求参数说明
 <table>
    <tr>
       <th>
@@ -63,7 +64,7 @@ method: trade.create<br/>
          是
       </td>
       <td>
-         产品类型：<br/>free_tour：自由行<br/>group_tour：跟团游<br/>local_tour：当地游<br/>flight：机票
+         产品类型：<br/>free_tour：自由行<br/>group_tour：跟团游<br/>local_tour：当地游<br/>flight：机票<br />hotel:酒店
       </td>
       <td>
          flight
