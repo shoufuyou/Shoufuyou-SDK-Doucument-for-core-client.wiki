@@ -17,7 +17,7 @@ product_name |产品名称 |String |是 |产品名称 |上海到东京五天三�
 product_url |产品url |String |否 |产品url |http://xx.com/products/10847841
 product_id |产品id |String |否 |产品id号 |10847841
 order_amount |订单总价 |Int |是 |订单总价（单位为分）|200000（2000元）
-periods |分期数 |Int |否 |订单分期数，目前支持1,3,6,12 |12
+periods |分期数 |Int |否 |订单分期数，目前支持1,3,6,12 输入0等于输入1 |12
 time_limit |订单有效时长 |Int |是 |订单有效时长（分钟），超过有效时间首付游将关闭该交易 |30
 tourist_adult_number |成年出行人数 |Int |是 |大于12周岁的是成年 |1
 tourist_kid_number |儿童出行人数 |Int |是 |2周岁（含）到12周岁（含）间的是儿童 |0
