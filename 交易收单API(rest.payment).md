@@ -24,7 +24,7 @@ periods|分期数|Int|是|用户下单所选分期数|1、3、6、12
 code|状态码|Int|接口状态
 message|消息|String|接口返回消息
 trade_number|交易号|String|首付游交易号
-trade_status|交易状态|Strint|交易状态
+trade_status|交易状态|Strint|交易状 (CANCELED,PAY_REJECTED,PAY_SUCCESS,LOAN_FAILED,LOAN_SUCCESS,PAY_FAILED,WAIT_PAY)
 merchant_order_id|商户订单id|String|商户订单号
 order_number|订单金额|String|订单金额
 
