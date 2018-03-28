@@ -17,7 +17,7 @@ product_name |产品名称 |String |是 |产品名称 |上海到东京五天三�
 product_url |产品url |String |否 |产品url |http://xx.com/products/10847841
 product_id |产品id |String |否 |产品id号 |10847841
 order_amount |订单总价 |Int |是 |订单总价（单位为分）|200000（2000元）
-periods |分期数 |Int |否 |订单分期数，目前支持1,3,6,12 输入0等于输入1 |12
+periods |分期数 |Int |是 |订单分期数，目前支持1,3,6,12 输入0等于输入1 |12
 time_limit |订单有效时长 |Int |是 |订单有效时长（分钟），超过有效时间首付游将关闭该交易 |30
 tourist_adult_number |成年出行人数 |Int |是 |大于12周岁的是成年 |1
 tourist_kid_number |儿童出行人数 |Int |是 |2周岁（含）到12周岁（含）间的是儿童 |0
@@ -26,9 +26,9 @@ flight_number |航班号 |String |否 |航班号（联程机票只需传输第�
 departure |出发城市 |String |是 |出发城市（联程机票只需传输第一个出发城市） |上海
 arrival |目的地城市 |String |是 |目的地城市（联程机票只需传输最后一个目的地城市） |东京
 departure_date |出发日期 |String |是 |出发日期（格式yyyy-MM-dd） |2016-03-04
-return_date |返程日期 |String |否 |单程机票该项可为空 |2016-03-26
-departure_time |出发时间 |String |否 |出发时间（格式yyyy-MM-dd HH:mm:ss） |2016-03-04 09:52:00
-arrival_time |到达时间 |String |否 |到达时间（格式yyyy-MM-dd HH:mm:ss） |2016-03-04 12:35:00
+return_date |返程日期 |String |是 |单程机票该项可为空 |2016-03-26
+departure_time |出发时间 |String |是 |出发时间（格式yyyy-MM-dd HH:mm:ss） |2016-03-04 09:52:00
+arrival_time |到达时间 |String |是 |到达时间（格式yyyy-MM-dd HH:mm:ss） |2016-03-04 12:35:00
 hotel_class |酒店星级 |Int |否 |酒店星级：1, 2, 3, 4, 5 |4
 source_type |订单来源类型 |String |是 |订单来源类型：ios, android, pc, wap, sdk可以根据此字段自动路由到pc或mobile. |android
 extra_param |额外参数 |String |否 |若使用该字段，则用户传非空值，收单接口原样返回 |android
