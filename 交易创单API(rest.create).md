@@ -50,28 +50,9 @@ message|错误消息|String|参照返回
 ### 响应参数示例
 ```
 {
-　　"trade_number":"201803201747098699",
+　　"trade_number":"201803281846070825",
 　　"merchant_activity":[
-　　　　{
-　　　　　　"period":2,
-　　　　　　"type":"立减",
-　　　　　　"memo":"随机立减30~2018元"
-　　　　},
-　　　　{
-　　　　　　"period":4,
-　　　　　　"type":"立减",
-　　　　　　"memo":"随机立减30~2018元"
-　　　　},
-　　　　{
-　　　　　　"period":7,
-　　　　　　"type":"立减",
-　　　　　　"memo":"随机立减30~2018元"
-　　　　},
-　　　　{
-　　　　　　"period":13,
-　　　　　　"type":"立减",
-　　　　　　"memo":"随机立减30~2018元"
-　　　　}
+
 　　],
 　　"pay_info":{
 　　　　"order_amount":120000,
@@ -79,29 +60,44 @@ message|错误消息|String|参照返回
 　　　　"monthly_payment":120000
 　　},
 　　"coupons":{
-　　　　"selected":{
-　　　　　　"id":5381,
-　　　　　　"created_time":"2018-01-08 15:25:34",
-　　　　　　"periods":"3,4",
-　　　　　　"discount_name":"砍价活动3期免息券",
-　　　　　　"discount_type":"free_interest",
-　　　　　　"is_valid":"0"
-　　　　},
+　　　　"selected":[
+
+　　　　],
 　　　　"items":[
+　　　　　　{
+　　　　　　　　"id":1,
+　　　　　　　　"created_time":"2018-01-19 10:18:25",
+　　　　　　　　"discount_amount":110000,
+　　　　　　　　"periods":"all",
+　　　　　　　　"discount_name":"总价立减1100.00元",
+　　　　　　　　"discount_type":"order",
+　　　　　　　　"is_valid":"1"
+　　　　　　},
+　　　　　　{
+　　　　　　　　"id":5039,
+　　　　　　　　"created_time":"2017-12-04 16:18:39",
+　　　　　　　　"discount_amount":110000,
+　　　　　　　　"periods":"4",
+　　　　　　　　"discount_name":"三期免息",
+　　　　　　　　"discount_type":"free_interest",
+　　　　　　　　"is_valid":"1",
+　　　　　　　　"discount_rate":"0.000000"
+　　　　　　},
 　　　　　　{
 　　　　　　　　"id":5381,
 　　　　　　　　"created_time":"2018-01-08 15:25:34",
+　　　　　　　　"discount_amount":110000,
 　　　　　　　　"periods":"3,4",
 　　　　　　　　"discount_name":"砍价活动3期免息券",
 　　　　　　　　"discount_type":"free_interest",
-　　　　　　　　"is_valid":"0"
+　　　　　　　　"is_valid":"1",
+　　　　　　　　"discount_rate":"0.000000"
 　　　　　　}
 　　　　]
 　　},
 　　"code":"10000",
 　　"message":"请求成功"
 }
-
 ```
 
 
