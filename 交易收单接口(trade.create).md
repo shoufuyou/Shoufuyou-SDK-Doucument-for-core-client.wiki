@@ -17,7 +17,7 @@ product_name|产品名称|String|是|产品名称|上海到东京五天三晚自
 product_url|产品url|String|否|产品url|http://xx.com/products/10847841
 product_id|产品id|String|否|产品id号|10847841
 order_amount|订单总价|Int|是|订单总价（单位为分），最小为1200|200000（2000元）
-periods|分期数|Int|是|订单分期数，目前支持1,3,6,12，不传或0则用户可选（1为新增，用户会进入授信流程）|12
+periods|分期数|Int|是|订单分期数，目前支持0,1,3,6,12，若分期选择在信用飞侧则传0|12
 time_limit|订单有效时长|Int|是|订单有效时长（分钟），超过有效时间首付游将关闭该交易|30
 tourist_adult_number|成年出行人数|Int|是|大于12周岁的是成年|1
 tourist_kid_number|儿童出行人数|Int|是|2周岁（含）到12周岁（含）间的是儿童|0
@@ -35,7 +35,7 @@ extra_param|额外参数|String|否|若使用该字段，则用户传非空值�
 return_url|回调地址|String|是|页面回调地址|https://xxx.com/return
 notify_url|通知地址|String|是|异步通知地址|https://xxx.com/after-pay-notify
 tourists|出行人列表(只传大人信息)|Array <Tourist>|是|出行人列表，根据出行人数填写，Tourist定义详见下方。|出行人列表，根据出行人数填写，Tourist定义详见下方。
-loan_user|融资人|String|是|当出行人和融资人为一人时候，loan_user和tourists中的信息一致。(目前阶段，仅川航需要。)|{"name":"刘少帅", "mobile": "610481199207013xxx", "id_card_number": "610481199207013xxx"}
+loan_user|融资人|String|否|当出行人和融资人为一人时候，loan_user和tourists中的信息一致。(目前阶段，仅川航需要。)|{"name":"刘少帅", "mobile": "610481199207013xxx", "id_card_number": "610481199207013xxx"}
 
 备注：
 * 请求参数务必要真实，必须和商户处的订单信息一致
