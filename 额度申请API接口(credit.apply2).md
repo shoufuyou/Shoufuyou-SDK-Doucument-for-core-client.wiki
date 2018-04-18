@@ -12,7 +12,8 @@ id_card_number|身份证号|String|必填|身份证号|410568198503035496
 name|姓名|String|必填|姓名|张三
 mobile|手机号|String|必填|手机号|18521643212
 source_type|端类型|String|必填|端类型|wap
-extra_param|额外参数|String|选填|额外参数|111 
+extra_param|额外参数|String|选填|额外参数|111
+ip|用户ip|String|必填|'127.0.0.1'
 
 ### 请求参数示例
 ```json
