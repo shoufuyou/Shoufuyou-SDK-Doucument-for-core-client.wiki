@@ -26,6 +26,7 @@
 - [交易创单API(rest.create)](https://github.com/shoufuyou/Shoufuyou-SDK-Doucument-for-core-client/wiki/%E4%BA%A4%E6%98%93%E5%88%9B%E5%8D%95API(rest.create))
 - [交易收款API(rest.payment)](https://github.com/shoufuyou/Shoufuyou-SDK-Doucument-for-core-client/wiki/%E4%BA%A4%E6%98%93%E6%94%B6%E5%8D%95API(rest.payment))
 - [绑卡操作API(rest.bind-card)](https://github.com/shoufuyou/Shoufuyou-SDK-Doucument-for-core-client/wiki/%E7%BB%91%E5%8D%A1API(rest.bind.card))
+- [贷后数据API(get.consumer.credit)](https://github.com/shoufuyou/Shoufuyou-SDK-Doucument-for-core-client/wiki/%E8%B4%B7%E5%90%8E%E6%95%B0%E6%8D%AEAPI(get.consumer.credit))
 
 其他：
 - [常见问题](https://github.com/shoufuyou/Shoufuyou-SDK-Doucument-for-core-client/wiki/%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98)
