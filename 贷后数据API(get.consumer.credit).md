@@ -25,7 +25,9 @@ end_time|记录开始时间|String|否|用户贷款记录生成结束时间|2019
 ----|------|----|----
 id |表自增id|String|
 bill_number|账单号|String|
-user_id|用户id|String|
+name|用户名称|String|
+mobile|手机号码|String|
+id_card_number|身份证号|String|
 external_bill_number|京东分期单号|String|
 period_number|第几期|String|
 payment_deadline|还款期限|String|
@@ -39,7 +41,6 @@ order_number|订单号|String|
 created_time|创建时间|String|
 last_modified_time|最后更新时间|String|
 loan_number|请款号|String|
-id_card_number|身份证号|String|
 days_overdue|逾期天数|String|
 refund_amount|退款金额|String|
 refund_overdue_fee|退逾期费|String|
