@@ -29,6 +29,8 @@ departure_date|出发日期|String|是|出发日期（格式yyyy-MM-dd）|2016-0
 return_date|返程日期|String|否|单程机票该项可为空|2016-03-26
 departure_time|出发时间|String|否|出发时间（格式yyyy-MM-dd HH:mm:ss）|2016-03-04 09:52:00
 arrival_time|到达时间|String|否|到达时间（格式yyyy-MM-dd HH:mm:ss）|2016-03-04 12:35:00
+suppiler_name|供应商名称|Int|否|供应商名称|xx旅游
+supplier_level|供应商评级|Int|否|供应商评级：1, 2, 3, 4, 5|5
 hotel_class|酒店星级|Int|否|酒店星级：1, 2, 3, 4, 5|4
 source_type|订单来源类型|String|是|订单来源类型：ios, android, pc, wap, sdk可以根据此字段自动路由到pc或mobile.|android
 extra_param|额外参数|String|否|若使用该字段，则用户传非空值，收单接口原样返回|android
